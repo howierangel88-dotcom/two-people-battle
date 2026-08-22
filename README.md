@@ -1,1 +1,1 @@
-# two-people-battle
+# two-player-battle
